@@ -1,0 +1,16 @@
+Reference b -1105/3084 k -4189/36 D -(x - 1)**2*(31613056*x**6 - 49714080*x**5 + 383413944*x**4 - 6847230*x**3 + 25743252*x**2 - 106895295*x + 67898372)/(351807300*x**3*(2*x**2 + 1))
+Common cubic displacement coefficient is -pi times 9499/10368
+baseline 31613056*u**6 + 139964256*u**5 + 609039384*u**4 + 1661928866*u**3 + 2282740266*u**2 + 1398813231*u + 345212019 [(1, 0), (1, 0)]
+baseline 703614600*u**2 + 1407229200*u + 1055421900 [(1, 0), (1, 0)]
+Both polar residuals cancel exactly.
+Contact and decay passed. Numerator and denominator degrees 61 64
+order 0 relative absolute maximum in ppm between 98 and 99 witness x 9616/8875
+0 99/1000000 -1 64 [(2, 1), (2, 1)]
+0 99/1000000 1 64 [(5, 4), (2, 1)]
+order 1 relative absolute maximum in ppm between 13053 and 13054 witness x 688/625
+1 6527/500000 -1 66 [(9, 8), (3, 2)]
+1 6527/500000 1 66 [(4, 3), (3, 2)]
+order 2 relative absolute maximum in ppm between 970447 and 970448 witness x 251952/244625
+2 60653/62500 -1 68 [(14, 7), (4, 3)]
+2 60653/62500 1 68 [(22, 10), (5, 3)]
+All exact checks passed.

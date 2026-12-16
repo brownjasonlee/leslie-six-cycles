@@ -1,0 +1,6 @@
+Model 8 SHA-256 49a683d2745e7dcf07ac9ec92cc4bdd19e4d981055b8323ef9d95eaf4004bf5d
+Scale, 22 exact decimal response coefficients and 6 bracket centers match.
+Both baseline field identities pass exact rational interpolation.
+primary all six endpoint signs, amplitudes and derivative bounds pass.
+refined all six endpoint signs, amplitudes and derivative bounds pass.
+PASS

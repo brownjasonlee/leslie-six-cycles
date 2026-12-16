@@ -1,0 +1,189 @@
+\input{style}
+\newcommand{\D}{\Delta}
+\newcommand{\R}{\mathcal R}
+\newcommand{\vF}{\mathcal X}
+\newcommand{\om}{\omega}
+\topic{01\quad / \quad RESEARCH NOTE}{Six cycles under a small change in feeding rate}
+{\sffamily\color{slate}A computer-assisted comparison in a Leslie predator--prey model}
+
+\lead{Abstract.} Consider two models that differ only in the rate at which a predator consumes prey. At every positive prey density the rates differ by less than 99 parts per million relative to the reference. Both curves are increasing, saturate at the same value and have a single common inflection. They agree through four derivatives at equilibrium. Yet one system converges to equilibrium from every positive initial state. The other has at least six nested limit cycles, including three attracting cycles, while the equilibrium remains locally attracting. This contrast persists when the predator growth constant is increased by any amount up to $0.01\%$.
+
+\includegraphics[width=\linewidth]{response.pdf}
+
+{\small\color{slate}\textbf{Figure 1.} A shows $10^6(T_1-T_0)/T_0$ near equilibrium. B shows the six certified cycles in the linear coordinates on page 3. The central point is the attracting equilibrium. The drawing uses numerical trajectories for orientation. The interval calculations on pages 4 and 5 certify the cycles.}
+
+\lead{Why the qualification matters.} The maximum relative change in slope is about $1.31\%$. In the second derivative it reaches $97.04\%$. Small errors in the rate can coexist with substantial changes in its derivatives. This is a constructed mathematical example. Neither the parameter choices nor the oscillations have been fitted to a population.
+
+{\small\sffamily\color{slate}AI-assisted research draft for independent review \quad / \quad Version 1}
+\newpage
+\topic{02\quad / \quad STATEMENT}{One family, fixed population laws}
+On $x>0$, $y>0$ take $p=62/257$, $s=3/257$ and
+\[
+ \dot x=g(x)-yT_\lambda(x),\quad g(x)=x(1-px),\qquad
+ \dot y=sy(1-y/x), \qquad 0\le\lambda\le1 .
+\]
+Set $U=x-1$, $d=13/125$, $u=U/d$, $z=(u^2-1)/(u^2+1)$. Write $C_j(\cos t)=\cos(jt)$ and define
+\[
+\begin{aligned}
+ T_0(x)&=\frac{585x^2}{257(2x^2+1)},\qquad T_\lambda=T_0+\lambda\D,\\
+ \D(x)&=d^3\left(\frac{x(6x^2-1)}{5}\right)^4
+ \frac{(1-13U+78U^2)u^5}{(1+u^2)^{11}}\sum_{j=0}^{21} c_j C_j(z).
+\end{aligned}
+\]
+The following decimals are exact, read across the rows from $c_0$ onwards.
+{\small\[
+\begin{array}{rrrrr}
+-35 & 35 & -35 & 35 & 21.2959434\\
+30.6341955 & 35 & -35 & 33.9252067 & -33.7845638\\
+35 & -35 & 35 & -25.1822162 & 6.589936\\
+-35 & 18.0162673 & 13.6404752 & 35 & 9.7567048\\
+5.4043348 & -5.0997111
+\end{array}
+\]}
+\lead{Theorem.} For the entire family, $(1,1)$ is the unique positive equilibrium and is locally asymptotically stable. At $\lambda=0$ it attracts all positive solutions. At $\lambda=1$ there are at least six hyperbolic limit cycles surrounding it, alternately repelling and attracting in increasing order of section radius. The three certified attracting cycles each have $\max x-\min x>0.10$. There is a least $\lambda_*\in(0,1)$ with a positive periodic orbit. Every periodic orbit there has transverse multiplier one.
+
+\sub{Shape certificate}
+At zero $\D=O(x^4)$, at infinity $\D=O(x^{-3})$, and at one $\D=O(U^5)$. With $E_j=\sup_{x>0}|\D^{(j)}/T_0^{(j)}|$, extending through removable singularities, exact rational tests give
+\[
+ 98<10^6E_0<99,\quad 13053<10^6E_1<13054,\quad
+ 970447<10^6E_2<970448 .
+\]
+In particular $T_\lambda'>0$ and $T_\lambda''$ has the sign of $T_0''$ on either side of $1/\sqrt6$. The fourth power of $6x^2-1$ preserves that simple inflection. Equilibria satisfy $y=x$ and $1-px=T_\lambda(x)$. The two sides move in opposite directions and agree at one.
+\newpage
+\topic{03\quad / \quad ANALYTIC PROOF}{The equilibrium stays attracting}
+Write $\vF_\lambda$ for the vector field, $F=g/T_0$, $k=-4189/36$. With arbitrary integration constants define the positive weight
+\[
+ M=y^{k-2}\exp(-k I+y/s+J)/T_0,\quad I'=\frac{s}{xT_0},\qquad
+ J'=\frac{1-2F/x}{T_0}.
+\]
+Differentiation gives
+\[
+ \frac{\operatorname{div}(M\vF_0)}M
+ =-(x-1)^2 A(x)-\frac{(y-F)^2}{x},\qquad
+ A(x)=\frac{P(x)}{351807300 x^3(2x^2+1)} ,
+\]
+{\small\[
+\begin{aligned}
+ P(x)={}&31613056 x^6-49714080 x^5+383413944 x^4-6847230 x^3\\
+ &+25743252 x^2-106895295 x+67898372 .
+\end{aligned}
+\]}
+The exact check on page 4 gives $P(x)>0$ for $x>0$. The weighted divergence is strictly negative except at equilibrium. The flux through a hypothetical closed trajectory is zero, contradicting Green's theorem. This excludes every positive cycle for the reference.
+
+\sub{A common local return expansion}
+Set $V=(65(y-1)-U)/8$ and $\rho^2=U^2+V^2$. At the origin the linearization is rotation with $\om=24/257$. The additional weighted divergence divided by $M$ is $-\lambda y(\D'+\D\,\partial_x\log M)=O(\rho^4)$. Since $F'(1)=1/65$, the quadratic part for every $\lambda$ is
+\[
+ -A(1)U^2-64V^2/65^2 .
+\]
+The constant linear change of coordinates preserves divergence of the transformed field. Start at $(r,0)$, $r>0$ small. Uniformly in $\lambda$, $\dot\theta=\om+O(\rho)$ and $\dd\rho/\dd\theta=O(\rho^2)$, so the entire turn has radius $r+O(r^2)$. Close the arc from $r$ to its return $\R_\lambda(r)$ by a radial segment. For this positively oriented curve the only flux is
+\[
+ \int_r^{\R_\lambda(r)} M\dot V\,\dd U
+ =-M(1,1)\frac{\pi r^4}{4}\left(A(1)+64/65^2\right)+O(r^5).
+\]
+Here the area integral may use a disk of radius $r$ up to $O(r^5)$. On the segment $\dot V=\om r+O(r^2)$. Thus $\R_\lambda(r)=r-(9499\pi/10368)r^3+O(r^4)$. Small returns decrease to zero. The same one-turn bound controls the initial approach to the section and excursions between returns, giving local attraction and stability uniformly in $\lambda$.
+\newpage
+\topic{04\quad / \quad VERIFICATION}{From rational polynomials to closed orbits}
+\lead{Exact inequalities.} The script \textsf{exact/shape.py} checks the divergence identity and the coefficient of the local return. It proves positivity of $P$ and the three upper bounds on page 2. For the latter, write each signed derivative ratio as $N/D$ after polynomial cancellation. Check $bD+N>0$ and $bD-N>0$ for the stated upper endpoint $b$ in ordinary units. This also certifies $D>0$.
+
+For $u\ge0$ substitute $u=t/(1-t)$, and for $-1/d\le u\le0$ substitute $u=-t/(d+1-t)$. Clear positive denominators and check positivity on $0\le t\le1$. The code uses exact Bernstein coefficients, subdividing at midpoints until every coefficient is strictly positive. Nonnegative Bernstein basis functions sum to one. For $P$ use $u=x-1$ and $d=1$. The lower bounds on page 2 follow by rational evaluation at $x=9616/8875$, $688/625$, $251952/244625$, respectively.
+
+\sub{A section test at the perturbed endpoint}
+For $\lambda=1$ write $(U,V)=r(c,s_1)$ where $c=\cos\theta$, $s_1=\sin\theta$, $A_1=\dot U+\om V$ and $B_1=\dot V-\om U$. Then
+\[
+ \frac{\dd r}{\dd\theta}
+ = \frac{r(c A_1+s_1 B_1)}{\om r+c B_1-s_1 A_1}.
+\]
+The following six disjoint section brackets $[r_i-10^{-8},r_i+10^{-8}]$ are in the physical coordinate $r=U=x-1$ at $V=0$. Signs are those of $\R_1(r)-r$ at the left and right ends. The interval columns are outward bounds from the finer rational-chart calculation.
+\begin{center}\small
+\begin{tabular}{lrccl}
+\toprule
+ & $r_i$ & Signs & $\R_1'$ & $100(\max x-\min x)$\\
+\midrule
+B1 & .0063436122771 & $-,+$ & $[1.0013374,1.0013384]$ & $[1.26370,1.26374]$\\
+B2 & .0529999966939 & $+,-$ & $[.9843876,.9843893]$ & $[10.30619,10.30652]$\\
+B3 & .0564835960069 & $-,+$ & $[1.0121486,1.0121503]$ & $[10.97091,10.97128]$\\
+B4 & .0689999994638 & $+,-$ & $[.9843878,.9843892]$ & $[13.33945,13.33994]$\\
+B5 & .0790714730752 & $-,+$ & $[1.0100642,1.0100659]$ & $[15.24266,15.24332]$\\
+B6 & .0850000015258 & $+,-$ & $[.9843877,.9843893]$ & $[16.35361,16.35436]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each sign pair forces a fixed point. The derivative avoids one throughout the bracket, proving local uniqueness and hyperbolicity. The positive angular speed certified on each turn gives one positive section hit per revolution. Uniqueness of trajectories and the ordered starting radii give distinct nested cycles. There may be other cycles.
+\newpage
+\topic{05\quad / \quad TWO IMPLEMENTATIONS}{How the turn is enclosed}
+\lead{Rational charts.} The C++17 program \textsf{chartcheck/six.cpp} represents one quadrant by $(c,s_1)=((1-t^2)/(1+t^2),2t/(1+t^2))$ for $0\le t\le1$. Rotate by a multiple of $\pi/2$ for the next quadrant. Multiply the radial right side by $2/(1+t^2)$ to obtain $\dd r/\dd t=f(t,r)$. Use 128 and 256 steps per quadrant. Each elementary binary64 operation is widened by one representable number at either end unless the result is handled exactly. Division requires a positive denominator.
+
+Each bracket is split into two closed halves. Enclose the trajectories on a half by its propagated center and derivative times the initial offsets. For a step of length $h$ starting with radius interval $I$, enclose $(r,q)'=(f,f_r q)=G(t,r,q)$ by a rectangle $B$ satisfying
+\[
+ (I,1)+[0,h]G([t_0,t_0+h],B)\subset\operatorname{int} B .
+\]
+Strict inclusion rules out first exit. Check positivity of $r,x,y$ and angular speed there. Taylor coefficients through degree ten are computed recursively by interval series arithmetic, with dual coefficients for derivatives. Enclose the order-eleven coefficient on the entire rectangle for the remainder. Multiply step derivatives to bound $\R_1'$. Enclose the two endpoint displacements by adding $\pm10^{-8}(\R_1'-1)$ to the center displacement.
+
+To bound extrema, subdivide each step into 256 slices. At elapsed time $t$ the radius belongs to $I+t[f]$. For each slice enclose $r c$ over the entire slice. The largest lower endpoint bounds the maximum from below and the largest upper endpoint bounds it from above. Apply the corresponding minima, subtract and take the hull across initial halves.
+
+\sub{Trigonometric charts}
+The Python implementation uses Arb at 224 bits with an order-twelve remainder in the angle variable. It advances each endpoint separately. For radial slope $f$ the difference of log return derivatives at any two starts is bounded by
+\[
+ \sum_i h \, \sup_i|f_{rr}|\,w_i\exp(h\sup_i |f_r|),
+\]
+where $w_i$ encloses the incoming radial separation. This follows by integrating the variational equation and bounding separation on each step. By the mean value theorem the return secant equals a derivative somewhere in the bracket. Exponentiating the log bound around that secant encloses all derivatives. The 24 endpoint, derivative and span intervals overlap across both methods for each C++ resolution.
+\newpage
+\topic{06\quad / \quad CONSEQUENCES}{How periodic behavior first becomes possible}
+\lead{The population cannot drift to the boundary.} Choose constants $Y>X>1/p$. The logistic upper bound brings $x$ below $X$ in finite time and keeps it there. Once $x\le X$, the predator equation similarly brings $y$ below $Y$. All solutions starting in the open quadrant exist and stay positive up to these entries. Indeed the same upper bounds enlarged to contain the initial state give bounded $x,y$ on finite intervals. Since $T_\lambda(x)/x$ stays bounded there, $\dot x/x$ is bounded below. Thus $x$ cannot reach zero in finite time, and then neither can $y$.
+
+Choose $0<\delta<1$ so small that
+\[
+ p\delta+Y\sup_{0<x\le\delta,\,0\le\lambda\le1} T_\lambda(x)/x<1/2 .
+\]
+This is possible by the common quadratic behavior at zero. When $x\le\delta$ and $y\le Y$ one has $\dot x/x>1/2$. Once $x\ge\delta$, for $y\le\delta/2$ one has $\dot y/y\ge s/2$. Thus every solution eventually enters the same forward invariant rectangle $[\delta,X]\times[\delta/2,Y]$. Every periodic orbit lies entirely in that rectangle.
+
+\lead{Global convergence for the reference.} For $\lambda=0$, if the set of forward limit points contains the equilibrium, local asymptotic stability forces convergence. Otherwise the Poincar\'e--Bendixson theorem gives a periodic orbit, contradicting page 3. At $\lambda=1$, the three hyperbolic attracting cycles and the locally attracting equilibrium give at least four distinct attracting outcomes, each with an open basin.
+
+\sub{The first parameter with a periodic orbit}
+The uniform local estimate on page 3 excludes periodic orbits from a common neighborhood of equilibrium. The remaining part of the rectangle is compact. If $\lambda_n\to\lambda$ and each $\lambda_n$ has a periodic orbit, select one point per orbit and pass to a convergent subsequence. Continuous dependence at each fixed finite time places the entire limiting forward trajectory in that same compact set, free of equilibria. Poincar\'e--Bendixson gives a cycle at $\lambda$. This requires no upper bound on periods.
+
+The parameter set admitting a periodic orbit is therefore closed. It misses zero, and hyperbolic persistence at one puts an interval adjacent to one in the set. Its minimum $\lambda_*$ lies strictly between them. A hyperbolic cycle there would persist to smaller parameters by the implicit function theorem on a transverse section. Hence every cycle there has transverse multiplier one, since planar return derivatives are positive. This argument does not determine $\lambda_*$, the number of cycles there or the type of bifurcation.
+\newpage
+\topic{07\quad / \quad ROBUSTNESS TEST}{Moving away from the critical linearization}
+Could the comparison depend on the exact linearization at equilibrium? Keep the two endpoint feeding curves, $p$ and all other constants fixed. Replace $s$ in the predator equation by
+\[
+ s_\eta=s(1+\eta),\qquad 0\le\eta\le10^{-4}.
+\]
+\lead{Extension.} For every such $\eta$ the reference still attracts every positive solution. The modified model still has at least six nested hyperbolic cycles of alternating stability with three attracting prey spans above $0.10$. For $\eta>0$ the common equilibrium is a hyperbolic sink.
+
+\lead{Analytic check.} The Jacobian at equilibrium has trace $s-s_\eta$ and determinant $64s s_\eta$. At $\eta=0$ use page 3. For the reference take $b=-1105/3084$, replace $s$ by $s_\eta$ in the weight and set $k=(b-1)/s_\eta$. The weighted divergence divided by the weight is now
+\[
+ -(x-1)^2 A(x)-(y-F)^2/x-s\eta .
+\]
+The trapping argument of page 6 still applies. The exact identities, including both transformed velocity components, are checked in \textsf{band/identities.py}.
+
+\sub{Covering an interval of parameters}
+For $\lambda=1$ use the six centers on page 4 with half-width $0.00045$. Divide both parts of the angular quotient by $r$. The extra term in $\dot V/r$ is $\eta\,s y(8c-s_1)/x$. The C++ calculation uses 64 and 128 steps per quadrant. Split each starting interval into 18 closed equal parts, using 54 on the innermost orbit. The endpoint signs use separate propagations at the two fixed ends for every $\eta$.
+
+Let $f$ be the resulting chart slope. For each part propagate its midpoint trajectory at the central parameter, the derivative $p_r$ with respect to initial radius and $q_\eta$ with respect to parameter. They satisfy
+\[
+ p_r'=f_r p_r,\quad p_r(0)=1,\qquad
+ q_\eta'=f_r q_\eta+f_\eta,\quad q_\eta(0)=0 .
+\]
+The entering radius is enclosed by the midpoint plus the two interval derivatives times the respective initial and parameter offsets, by the mean value theorem. Use page 5's inclusion test for each variation, composing local radial derivatives and carrying the parameter derivative across steps. Both resolutions give the sign and stability pattern of page 4 over the full band. Only the nominal parameter has the separate trigonometric check. The band is a sufficient interval. Its upper end need not be maximal.
+\newpage
+\topic{08\quad / \quad SCOPE AND REPLICATION}{What the example adds}
+\lead{Known context.} Wyse et al.\ study the sensitivity of predator--prey dynamics to the choice of functional response, including the Leslie--Gower--May system [1]. Dai, Zhao and Sang construct four limit cycles in a Leslie model with a specific generalized Holling III response [2]. Sun obtains arbitrary prescribed counts in a different construction that varies per-capita prey growth [3].
+
+The contribution proposed here is an explicit, reproducible pair with fixed population laws, a common attracting equilibrium, matching derivatives through order four and a global pointwise tolerance. The perturbed response is a deliberately chosen rational function with 22 Chebyshev coefficients. The example is neither a genericity result nor evidence that the chosen rate, slope or second derivative can be measured in an ecosystem. No claim of historical priority is made.
+
+\sub{Why this leaves the narrower problem open}
+In the family of [2] and the registered question [4], $x^2/T(x)$ is a quadratic polynomial. If this held for $T_1$, the difference $x^2/T_1-x^2/T_0$ would be a quadratic with a zero of order at least five at one. That forces it to vanish identically, contradicting the lower bound on $E_0$. Thus the six orbits do not establish a new count for the quadratic-denominator family.
+
+\sub{Reproduction and disclosure}
+Run \textsf{python3 -B verify.py} at the package root after installing the pinned dependencies. The exact calculation, the two chart resolutions and the angular cross-check run locally. The two nominal implementations share the coefficients, the section and bracket centers. The figure uses a separate ordinary numerical integration for illustration only.
+
+This draft and the verification code were developed with OpenAI Codex under human direction. Review so far has been internal and AI-assisted. Replaying the code cannot exclude a common mathematical error. Independent verification is welcome, particularly of the interval remainder, local flux expansion and prior overlap.
+
+{\small
+\textbf{[1]} S. K. Wyse et al.\ (2022). \href{https://arxiv.org/abs/2201.11256}{Structural sensitivity in the functional responses of predator--prey models}. \emph{Ecological Complexity} 51, 101014.\par
+\textbf{[2]} Y. Dai, Y. Zhao and B. Sang (2018 preprint). \href{https://arxiv.org/abs/1806.04401}{Four limit cycles in a predator--prey system of Leslie type with generalized Holling type III functional response}.\par
+\textbf{[3]} Z. Sun. \href{https://hexagonmath.org/pdf/2611.00397v1}{Limit Cycles under Concave Per-Capita Growth}, version 1.\par
+\textbf{[4]} Left to Solve. \href{https://lefttosolve.com/biology/p/leslie-holling-iii-limit-cycles}{More than four limit cycles in the Leslie predator--prey model with generalized Holling III response}.\par
+}
+\end{document}

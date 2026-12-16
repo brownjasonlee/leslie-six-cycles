@@ -1,0 +1,9 @@
+B 1 0.0063436122771 steps 320 displacements [-1.337901548e-11 +/- 2.21e-21] [1.337914581e-11 +/- 4.51e-21] multiplier [1.001338 +/- 4.10e-7] prey span (%) [1.2637 +/- 4.08e-5]
+B 2 0.0529999966939 steps 320 displacements [1.56106e-10 +/- 6.76e-16] [-1.5612e-10 +/- 5.33e-15] multiplier [0.98439 +/- 2.25e-6] prey span (%) [10.31 +/- 5.21e-3]
+B 3 0.0564835960069 steps 512 displacements [-1.2150870e-10 +/- 4.22e-18] [1.2148009e-10 +/- 7.35e-18] multiplier [1.012149 +/- 8.72e-7] prey span (%) [10.97 +/- 2.39e-3]
+B 4 0.0689999994638 steps 512 displacements [1.560471e-10 +/- 5.03e-17] [-1.561830e-10 +/- 6.22e-17] multiplier [0.98439 +/- 2.08e-6] prey span (%) [13.34 +/- 1.96e-3]
+B 5 0.0790714730752 steps 512 displacements [-1.00781e-10 +/- 5.16e-16] [1.00520e-10 +/- 2.02e-16] multiplier [1.010065 +/- 5.18e-7] prey span (%) [15.24 +/- 5.86e-3]
+B 6 0.0850000015258 steps 512 displacements [1.55927e-10 +/- 3.39e-16] [-1.56303e-10 +/- 4.28e-16] multiplier [0.98439 +/- 2.06e-6] prey span (%) [16.35 +/- 7.30e-3]
+PASS all six Model B brackets, signs, derivatives and three span tests
+PASS all 24 enclosure intersections with primary.log
+PASS all 24 enclosure intersections with refined.log

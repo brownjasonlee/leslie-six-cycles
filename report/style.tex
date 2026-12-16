@@ -1,0 +1,33 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=0.94in,right=0.94in,top=0.82in,bottom=0.87in,footskip=29pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,xcolor,hyperref}
+\definecolor{ink}{HTML}{142F49}
+\definecolor{pine}{HTML}{007566}
+\definecolor{slate}{HTML}{536679}
+\definecolor{edge}{HTML}{C6D5DE}
+\hypersetup{colorlinks,linkcolor=pine,urlcolor=pine,pdftitle={Six cycles under a small change in feeding rate},pdfsubject={Mathematical population dynamics, research draft}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.5pt}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{4pt}\setlength{\belowdisplayshortskip}{4pt}
+\linespread{1.17}\raggedbottom
+\makeatletter
+\def\ps@research{\def\@oddhead{}\let\@evenhead\@oddhead
+\def\@oddfoot{\sffamily\footnotesize\color{slate}Population dynamics\quad / \quad Research draft\hfill 16 December 2026\quad / \quad \textbf{\thepage}}\let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{research}
+\newcommand{\topic}[2]{\noindent{\sffamily\small\bfseries\color{pine}#1}\hfill{\sffamily\small\color{slate}LESLIE MODEL}\par\vspace{5pt}
+{\color{edge}\hrule height 0.8pt}\vspace{10pt}
+{\noindent\LARGE\sffamily\bfseries\color{ink}#2\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\vspace{4pt}{\large\sffamily\bfseries\color{ink}#1\par}\nobreak}
+\newcommand{\lead}[1]{{\sffamily\bfseries\color{pine}#1}\enspace}
+\newcommand{\Lip}{\operatorname{Lip}}
+\newcommand{\TT}{T_0}
+\newcommand{\KK}{K_*}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\avg}[1]{\left\langle #1\right\rangle}
+\newcommand{\A}{\mathcal A}
+\newcommand{\BB}{\mathcal B}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\rk}{\rho}
+\begin{document}

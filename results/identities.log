@@ -1,0 +1,3 @@
+PASS coefficient and center equality
+PASS symbolic divergence and equilibrium for variable s
+PASS both divided velocity identities for arbitrary additive rate and eta
