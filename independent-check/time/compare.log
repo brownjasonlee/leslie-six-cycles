@@ -1,0 +1,32 @@
+Nominal, order 16 at 1/4 and order 18 at 1/8
+B 1 steps 270 time [67.2843 +/- 3.90e-5] center D [-3.34863441609e-17 +/- 5.67e-29] left [-1.34e-11 +/- 5.84e-14] right [1.34e-11 +/- 5.85e-14] slope [1.00134 +/- 5.84e-6] span percent [1.263716709 +/- 1.32e-10] [1.263723224 +/- 1.11e-10]
+B 1 steps 539 time [67.2843 +/- 3.84e-5] center D [-3.348634416094706433345e-17 +/- 7.65e-39] left [-1.34e-11 +/- 5.78e-14] right [1.34e-11 +/- 5.79e-14] slope [1.00134 +/- 5.78e-6] span percent [1.263716711 +/- 2.47e-11] [1.263723850 +/- 1.58e-10]
+Direct 1 left [-1.337901548221e-11 +/- 1.82e-24] physical time [67.284319781840 +/- 9.0e-15]
+Direct 1 right [1.337914580549e-11 +/- 1.25e-24] physical time [67.284319799141 +/- 4.18e-13]
+Nominal, order 16 at 1/4 and order 18 at 1/8
+B 2 steps 270 time [67.40940 +/- 6.14e-6] center D [-9.8e-15 +/- 5.87e-17] left [1.561e-10 +/- 2.01e-14] right [-1.561e-10 +/- 3.98e-14] slope [0.98439 +/- 2.99e-6] span percent [10.30632157 +/- 2.67e-9] [10.30634593 +/- 2.48e-9]
+B 2 steps 540 time [67.40940 +/- 5.80e-6] center D [-9.844031752e-15 +/- 2.75e-25] left [1.561e-10 +/- 1.78e-14] right [-1.561e-10 +/- 3.74e-14] slope [0.98439 +/- 2.76e-6] span percent [10.30632163 +/- 5.41e-10] [10.30634550 +/- 3.21e-9]
+Direct 2 left [1.56106013173e-10 +/- 3.42e-22] physical time [67.409401972207 +/- 4.70e-13]
+Direct 2 right [-1.56124663007e-10 +/- 4.87e-22] physical time [67.409402065717 +/- 1.7e-15]
+Nominal, order 16 at 1/4 and order 18 at 1/8
+B 3 steps 270 time [67.42723 +/- 7.37e-6] center D [-1.45e-14 +/- 7.79e-17] left [-1.215e-10 +/- 2.40e-14] right [1.215e-10 +/- 3.52e-14] slope [1.01215 +/- 2.07e-6] span percent [10.97105600 +/- 3.62e-10] [10.97108425 +/- 1.26e-9]
+B 3 steps 540 time [67.42723 +/- 7.02e-6] center D [-1.4533241886e-14 +/- 7.07e-25] left [-1.215e-10 +/- 2.12e-14] right [1.215e-10 +/- 3.24e-14] slope [1.01215 +/- 1.79e-6] span percent [10.97105606 +/- 4.23e-9] [10.97108191 +/- 1.21e-9]
+Direct 3 left [-1.2150870097e-10 +/- 1.22e-21] physical time [67.427226638865 +/- 3.70e-14]
+Direct 3 right [1.2148008590e-10 +/- 2.87e-21] physical time [67.427226746671 +/- 1.27e-13]
+Nominal, order 16 at 1/4 and order 18 at 1/8
+B 4 steps 270 time [67.49252 +/- 4.42e-6] center D [-7e-14 +/- 3.52e-15] left [1.560e-10 +/- 6.60e-14] right [-1.562e-10 +/- 3.60e-14] slope [0.98439 +/- 3.25e-6] span percent [13.33958673 +/- 2.23e-10] [13.33962292 +/- 4.11e-9]
+B 4 steps 540 time [67.49252 +/- 3.98e-6] center D [-6.80211234e-14 +/- 3.33e-23] left [1.560e-10 +/- 6.04e-14] right [-1.562e-10 +/- 3.03e-14] slope [0.98439 +/- 2.84e-6] span percent [13.33958682 +/- 2.32e-9] [13.33961540 +/- 3.68e-9]
+Direct 4 left [1.56047078e-10 +/- 4.03e-19] physical time [67.492519421683 +/- 2.44e-13]
+Direct 4 right [-1.561829657e-10 +/- 5.43e-20] physical time [67.492519536966 +/- 2.85e-13]
+Nominal, order 16 at 1/4 and order 18 at 1/8
+B 5 steps 271 time [67.56121 +/- 8.80e-6] center D [-1e-13 +/- 4.98e-14] left [-1.008e-10 +/- 5.73e-14] right [1.005e-10 +/- 5.78e-14] slope [1.01007 +/- 6.81e-6] span percent [15.24286372 +/- 1.57e-9] [15.24291050 +/- 1.55e-9]
+B 5 steps 541 time [67.56121 +/- 8.33e-6] center D [-1.30284488e-13 +/- 7.15e-22] left [-1.008e-10 +/- 3.26e-14] right [1.005e-10 +/- 3.32e-14] slope [1.01007 +/- 6.29e-6] span percent [15.24286380 +/- 4.76e-10] [15.24290836 +/- 4.95e-10]
+Direct 5 left [-1.0078061e-10 +/- 5.45e-18] physical time [67.561214846778 +/- 3.85e-13]
+Direct 5 right [1.00519929e-10 +/- 8.29e-19] physical time [67.561214990946 +/- 4.08e-13]
+Nominal, order 16 at 1/4 and order 18 at 1/8
+B 6 steps 271 time [67.60192 +/- 4.05e-6] center D [-2e-13 +/- 8.92e-14] left [1.56e-10 +/- 1.69e-13] right [-1.56e-10 +/- 3.99e-13] slope [0.98439 +/- 3.35e-6] span percent [16.35382547 +/- 4.01e-9] [16.35386948 +/- 4.74e-9]
+B 6 steps 541 time [67.60192 +/- 3.55e-6] center D [-1.8770895e-13 +/- 1.44e-21] left [1.559e-10 +/- 4.04e-14] right [-1.563e-10 +/- 1.58e-14] slope [0.98439 +/- 2.81e-6] span percent [16.35382557 +/- 3.77e-9] [16.35386846 +/- 2.83e-10]
+Direct 6 left [1.5592704e-10 +/- 7.86e-18] physical time [67.601919690031 +/- 4.84e-13]
+Direct 6 right [-1.5630313e-10 +/- 7.14e-18] physical time [67.601919819439 +/- 8.34e-14]
+PASS all six orbits, two full bracket resolutions and twelve direct endpoint tests
+PASS 30 chart and 24 angular table comparisons

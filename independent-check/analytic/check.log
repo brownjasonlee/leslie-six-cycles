@@ -1,0 +1,5 @@
+T > 0 and |Delta| < p |x-1| away from x=1. Unique equilibrium.
+Trace, determinant, nominal rotation and extra band term verified.
+Weighted divergence and positive polynomial decomposition verified.
+Return cubic / pi = -5717/3120 + 617437/673920 = -9499/10368
+A(1) = 38356891/117269100 . Flux calculation agrees.

@@ -1,0 +1,24 @@
+Delta orders at x=0, x=1, 6x^2=1, infinity: (4, 5, 4, 3)
+T0(1)=1-p and the two reference derivative identities verified
+E0 (ppm) reduced degrees (61, 64)
+  denominator positive throughout, both endpoint limits zero
+  critical polynomial squarefree degree 56 Sturm variations at x=0,+infinity (40, 11) distinct interior critical points 29
+  unique maximizer x in [1.083689613915242, 1.083689613915243]
+  supremum (ppm) in [98.3794902465, 98.3794902466]
+  other stationary values, absolute (ppm) less than 66
+  PASS: 98 < 10^6 E0 < 99
+E1 (ppm) reduced degrees (65, 66)
+  denominator positive throughout, both endpoint limits zero
+  critical polynomial squarefree degree 63 Sturm variations at x=0,+infinity (45, 11) distinct interior critical points 34
+  unique maximizer x in [1.100874681371275, 1.100874681371276]
+  supremum (ppm) in [13053.7841942887, 13053.7841942888]
+  other stationary values, absolute (ppm) less than 10459
+  PASS: 13053 < 10^6 E1 < 13054
+E2 (ppm) reduced degrees (67, 68)
+  denominator positive throughout, both endpoint limits zero
+  extended ratio has a simple zero at the inflection
+  critical polynomial squarefree degree 66 Sturm variations at x=0,+infinity (51, 7) distinct interior critical points 44
+  unique maximizer x in [1.029950855879184, 1.029950855879185]
+  supremum (ppm) in [970447.1804872517, 970447.1804872518]
+  other stationary values, absolute (ppm) less than 970168
+  PASS: 970447 < 10^6 E2 < 970448

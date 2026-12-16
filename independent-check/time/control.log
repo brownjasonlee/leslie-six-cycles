@@ -1,0 +1,7 @@
+PASS U=.0063436122771 V=0 eta=0
+PASS U=.0850000015258 V=0 eta=0
+PASS U=-.0652 V=-.017 eta=.0001
+PASS U=0 V=.04 eta=.000027
+PASS U=.0063436122771 V=0 eta=.0001
+PASS U=.0850000015258 V=0 eta=.0001
+PASS 612 coefficient overlaps and 42 ambient checks
